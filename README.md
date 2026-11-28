@@ -22,12 +22,14 @@ I build small, sharp tools that make AI coding agents and development workflows 
 
 - **Agent infrastructure** — quota monitoring, handoffs between agents, local knowledge retrieval, and reproducible environment setup.
 - **Local-first by default** — project data stays on the machine, credentials stay out of config, and tools degrade gracefully when offline.
-- **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware (mostly private while unfinished).
+- **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware.
 - **Rust and TypeScript** — Rust for CLIs and services where startup time and memory matter; TypeScript for product surfaces.
 
 I care about tooling that is honest about what it verified: no fabricated results, no hidden writes, no silent failure.
 
 ## Featured projects
+
+These are the public repositories only. The rest of my work (health-tech apps, private client projects, and experiments still in progress) stays private.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
