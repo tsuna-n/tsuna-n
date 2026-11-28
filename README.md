@@ -2,7 +2,7 @@
 
 # Natthapon Sitha
 
-**Backend & full-stack engineer — developer tooling, AI agent infrastructure, and health-tech**
+**Backend & full-stack engineer — developer tooling, AI agent infrastructure, IoT, and health-tech**
 
 Udon Thani, Thailand
 
@@ -23,6 +23,7 @@ I build small, sharp tools that make AI coding agents and development workflows 
 - **Agent infrastructure** — quota monitoring, handoffs between agents, local knowledge retrieval, and reproducible environment setup.
 - **Local-first by default** — project data stays on the machine, credentials stay out of config, and tools degrade gracefully when offline.
 - **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware.
+- **IoT and embedded** — ESP32-C3 firmware for sensor devices (Wi-Fi, BLE, WebSocket) feeding web dashboards and SQLite stores, plus the analog circuit work that keeps the readings honest.
 - **Rust and TypeScript** — Rust for CLIs and services where startup time and memory matter; TypeScript for product surfaces.
 
 I care about tooling that is honest about what it verified: no fabricated results, no hidden writes, no silent failure.
@@ -40,7 +41,7 @@ These are the public repositories only. The rest of my work (health-tech apps, p
 
 ## Working with
 
-`Rust` · `TypeScript` · `Next.js` · `Go` · `Python` · `FastAPI` · `PostgreSQL` · `SQLite` · `Prisma` · `Docker` · `Linux` · `Wayland / Hyprland`
+`Rust` · `TypeScript` · `Next.js` · `Go` · `Python` · `FastAPI` · `PostgreSQL` · `SQLite` · `Prisma` · `Docker` · `Linux` · `Wayland / Hyprland` · `ESP32-C3` · `Arduino` · `BLE / Wi-Fi`
 
 ## GitHub activity
 
