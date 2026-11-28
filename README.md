@@ -9,9 +9,12 @@ Backend & full-stack engineer — developer tooling, AI agent infrastructure, Io
 Udon Thani, Thailand
 
 [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Lua](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)](https://neovim.io/)
 
 </div>
@@ -29,7 +32,7 @@ I am the founder and CTO of **Beetroot Technology**, where I lead engineering en
 - **Local-first by default** — project data stays on the machine, credentials stay out of config, and tools degrade gracefully when offline.
 - **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware.
 - **IoT and embedded** — ESP32-C3 firmware for sensor devices (Wi-Fi, BLE, WebSocket) feeding web dashboards and SQLite stores, plus the analog circuit work that keeps the readings honest.
-- **Rust and TypeScript** — Rust for CLIs and services where startup time and memory matter; TypeScript for product surfaces.
+- **Systems languages** — Rust, C++ and Java where performance, memory, or an existing JVM ecosystem decides the choice.
 
 I care about tooling that is honest about what it verified: no fabricated results, no hidden writes, no silent failure.
 
@@ -46,7 +49,7 @@ These are the public repositories only. The rest of my work (health-tech apps, p
 
 ## Working with
 
-`Rust` · `TypeScript` · `Next.js` · `Go` · `Python` · `FastAPI` · `PostgreSQL` · `SQLite` · `Prisma` · `Docker` · `Linux` · `Wayland / Hyprland` · `ESP32-C3` · `Arduino` · `BLE / Wi-Fi`
+`Rust` · `C++` · `Java` · `TypeScript` · `Next.js` · `Go` · `Python` · `FastAPI` · `PostgreSQL` · `SQLite` · `Prisma` · `Docker` · `Linux` · `Wayland / Hyprland` · `ESP32-C3` · `Arduino` · `BLE / Wi-Fi`
 
 ## GitHub activity
 
