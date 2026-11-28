@@ -22,7 +22,7 @@ I build small, sharp tools that make AI coding agents and development workflows 
 
 - **Agent infrastructure** — quota monitoring, handoffs between agents, local knowledge retrieval, and reproducible environment setup.
 - **Local-first by default** — project data stays on the machine, credentials stay out of config, and tools degrade gracefully when offline.
-- **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware.
+- **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware (mostly private while unfinished).
 - **Rust and TypeScript** — Rust for CLIs and services where startup time and memory matter; TypeScript for product surfaces.
 
 I care about tooling that is honest about what it verified: no fabricated results, no hidden writes, no silent failure.
@@ -34,9 +34,6 @@ I care about tooling that is honest about what it verified: no fabricated result
 | [**libraryCU**](https://github.com/tsuna-n/libraryCU) | Privacy-first knowledge companion for coding agents: scans a project, explains compiler and runtime errors, and retrieves local evidence without sending code anywhere. | Rust, SQLite |
 | [**agent-limit-monitor**](https://github.com/tsuna-n/agent-limit-monitor) | Watches AI coding agent quotas from the terminal, warns before exhaustion, and hands project work off between Codex, Claude Code, OpenCode, and Antigravity. | Python, Linux |
 | [**my-setup-jcode**](https://github.com/tsuna-n/my-setup-jcode) | Snapshot and restore a whole agent environment: config, MCP servers, project-scoped bridges. Credentials are scrubbed and paths kept portable. | Shell, Python |
-| [**smartgripApp**](https://github.com/tsuna-n/smartgripApp) | Hand-grip monitoring app backed by SQLite, with ESP32-C3 firmware for the sensing hardware. | TypeScript, Next.js |
-| [**allercare**](https://github.com/tsuna-n/allercare) | Thai self-care research prototype for allergy tracking, deployed on Vercel with Neon PostgreSQL. | Next.js, Prisma, PostgreSQL |
-| [**gather-team-rooms**](https://github.com/tsuna-n/gather-team-rooms) | Account-free team rooms with discussions, video, voice calls and screen sharing. | Go |
 | [**nvim-tsuna**](https://github.com/tsuna-n/nvim-tsuna) | Personal Neovim configuration, kept as a working backup I can rebuild anywhere. | Lua |
 
 ## Working with
