@@ -2,7 +2,9 @@
 
 # Natthapon Sitha
 
-**Backend & full-stack engineer — developer tooling, AI agent infrastructure, IoT, and health-tech**
+**Founder & CTO, Beetroot Technology**
+
+Backend & full-stack engineer — developer tooling, AI agent infrastructure, IoT, and health-tech
 
 Udon Thani, Thailand
 
@@ -20,6 +22,9 @@ Udon Thani, Thailand
 
 I build small, sharp tools that make AI coding agents and development workflows more predictable.
 
+I am the founder and CTO of **Beetroot Technology**, where I lead engineering end to end: product direction, architecture, and the Rust and TypeScript services behind it.
+
+- **Founder & CTO** — running a small company means owning architecture, delivery, and the hard calls that come with both.
 - **Agent infrastructure** — quota monitoring, handoffs between agents, local knowledge retrieval, and reproducible environment setup.
 - **Local-first by default** — project data stays on the machine, credentials stay out of config, and tools degrade gracefully when offline.
 - **Health tech** — accessible monitoring apps and research prototypes on Next.js, Prisma, SQLite, and ESP32 firmware.
